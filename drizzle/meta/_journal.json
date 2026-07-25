@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785009373565,
+      "tag": "0000_optimal_vector",
+      "breakpoints": true
+    }
+  ]
+}
