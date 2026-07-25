@@ -8,6 +8,13 @@
       "when": 1785009373565,
       "tag": "0000_optimal_vector",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785010428545,
+      "tag": "0001_wooden_speed_demon",
+      "breakpoints": true
     }
   ]
 }

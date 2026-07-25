@@ -77,5 +77,46 @@ input[type=range]::-webkit-slider-thumb { appearance:none; width:29px; height:29
 .waiting { text-align:center; color:#727972; font-size:9px; margin:16px; }
 .secondary { width:100%; margin-top:8px; background:#252b27; color:#dbe0dc; }
 .toast { position:fixed; z-index:8; left:50%; bottom:24px; transform:translateX(-50%); width:max-content; max-width:calc(100% - 36px); background:var(--green); color:#11150f; padding:12px 18px; border-radius:10px; font-size:11px; font-weight:900; box-shadow:0 12px 30px #0008; }
+.landing { min-height:calc(100vh - 70px); padding-top:52px; display:flex; flex-direction:column; justify-content:center; }
+.landing h1 { font-size:45px; line-height:.95; letter-spacing:-2.3px; margin-bottom:17px; }
+.landing .lead { max-width:360px; font-size:15px; }
+.ballMark { width:70px; height:70px; border-radius:50%; margin-bottom:25px; display:grid; place-items:center; color:#10140f; background:var(--green); font-size:22px; font-weight:1000; transform:rotate(-7deg); box-shadow:0 0 45px #baff2930; }
+.primary { border:0; border-radius:10px; background:var(--green); color:#10140f; padding:15px 18px; font-size:12px; font-weight:900; cursor:pointer; }
+.primary:disabled { background:#343a34; color:#777e77; cursor:not-allowed; }
+.wide { width:100%; min-height:50px; margin-top:9px; }
+.featureStrip { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; border-top:1px solid var(--line); margin-top:31px; padding-top:18px; }
+.featureStrip span { color:#737b74; font-size:8px; text-align:center; line-height:1.4; }
+.featureStrip b { display:block; color:#dce1dc; font-size:10px; margin-bottom:3px; }
+.setupForm { display:flex; flex-direction:column; gap:15px; }
+.setupForm label { display:flex; flex-direction:column; gap:7px; color:#abb2ac; font-size:10px; font-weight:800; letter-spacing:.5px; }
+.setupForm label small { color:#697169; font-weight:400; }
+.setupForm input,.setupForm textarea,.codeInput,.pinGate input { width:100%; border:1px solid var(--line); border-radius:10px; background:#171c19; color:var(--ink); padding:14px; outline:none; font-size:14px; }
+.setupForm input:focus,.setupForm textarea:focus,.codeInput:focus,.pinGate input:focus { border-color:var(--green); box-shadow:0 0 0 3px #baff2912; }
+.setupForm textarea { resize:vertical; line-height:1.55; }
+.formRow { display:grid; grid-template-columns:1fr 14px 1fr; gap:8px; align-items:end; }
+.formRow>span { padding-bottom:15px; text-align:center; color:#777e78; font-weight:900; }
+.formError { color:#ff8876; background:#321e1a; border:1px solid #6b332b; padding:10px 12px; border-radius:8px; font-size:10px; line-height:1.4; }
+.successCheck { width:52px; height:52px; display:grid; place-items:center; border-radius:50%; background:var(--green); color:#10140f; font-size:24px; font-weight:900; margin-bottom:20px; }
+.codeCard { background:linear-gradient(145deg,#222b20,#171c19); border:1px solid #46563b; border-radius:14px; padding:17px; text-align:center; margin-bottom:14px; }
+.codeCard span { display:block; color:#858d86; font-size:8px; letter-spacing:1.5px; font-weight:900; margin-bottom:4px; }
+.codeCard strong { color:var(--green); font-size:37px; letter-spacing:7px; }
+.qr { display:block; width:min(270px,100%); aspect-ratio:1; margin:0 auto 8px; padding:10px; border-radius:14px; background:#f7f8f2; }
+.pinSheet { border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:23px; }
+.pinHead,.pinRow { display:flex; align-items:center; justify-content:space-between; }
+.pinHead { padding:10px 14px; background:#212722; color:#778078; font-size:8px; font-weight:900; letter-spacing:1px; }
+.pinRow { min-height:61px; padding:9px 16px 9px 12px; border-top:1px solid var(--line); background:#151a17; }
+.pinRow>span { display:flex; align-items:center; gap:11px; font-size:13px; font-weight:800; }
+.pinRow strong { color:var(--green); font-size:19px; letter-spacing:3px; }
+.securityNote { color:#777f78; font-size:9px; line-height:1.5; text-align:center; padding:8px 12px; }
+.joinScreen { padding-top:65px; }
+.joinScreen h1 { font-size:38px; }
+.codeInput { height:74px; text-align:center; text-transform:uppercase; font-size:30px; font-weight:900; letter-spacing:7px; color:var(--green); margin:6px 0 8px; }
+.playerCard.selected { border-color:var(--green); background:#20291d; box-shadow:0 0 0 2px #baff2914; }
+.pinGate { margin-top:18px; background:#171c19; border:1px solid #3c453d; border-radius:14px; padding:16px; }
+.pinGate>div:first-child { display:flex; flex-direction:column; gap:3px; margin-bottom:13px; }
+.pinGate b { font-size:14px; }
+.pinGate span { color:#7c847d; font-size:9px; }
+.pinGate input { text-align:center; font-size:24px; letter-spacing:9px; color:var(--green); }
+.lockedHint { display:block; margin:-6px 0 21px; color:#a6af9e; background:#20271e; border:1px solid #3b4735; border-radius:9px; padding:10px 12px; font-size:9px; text-align:center; }
 @media (min-width:481px) { body { background:#080b09; } main { box-shadow:0 0 80px #000; } }
 @media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; animation:none!important; transition:none!important; } }
